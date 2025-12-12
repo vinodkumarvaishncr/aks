@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: vinod-mypod1
+  labels:
+    app: vinod-myapp1
+spec:
+  containers:
+  - name: reactuicon1
+    image: vinodkumarvaishncr/vinodvaish:v1
+    ports:
+    - containerPort: 80
